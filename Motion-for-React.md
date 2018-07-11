@@ -15,7 +15,7 @@ This is list of libraries, articles and demos about Motion for React.
 
 # JavaScript Animation Libraries  
   
-This is a collection of JS motion libraries that can be used with React, using implementation different techniques. 
+This is a collection of JS motion libraries that can be used with React, using different implementation techniques. 
 
 ### GSAP
 
@@ -27,7 +27,7 @@ This is a collection of JS motion libraries that can be used with React, using i
 
 * [Anime.js](http://animejs.com/) - JavaScript Animation Engine.
 * [React + Anime](https://codepen.io/alexzaworski/pen/QpzJRr) - DEMO: Image slider with thumbnail previews.
- - [React + Anime](https://codepen.io/alaingalvan/pen/WGJLmE) - DEMO: Reactive Example
+* [React + Anime](https://codepen.io/alaingalvan/pen/WGJLmE) - DEMO: Reactive Example
 
 ### Velocity.js
 

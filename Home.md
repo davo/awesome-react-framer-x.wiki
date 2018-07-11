@@ -1,1 +1,3 @@
-Welcome to the awesome-react-framer-x wiki!
+## Resources to keep learning about React
+
+* [Motion for React](https://github.com/davo/awesome-react-framer-x/wiki/Motion-for-React) - A list of libraries, articles and demos about Motion for React.

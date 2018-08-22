@@ -5,13 +5,20 @@ This is list of libraries, articles and demos about Motion for React.
 
 # React based Animation Libraries
 
+
+* 🆕[React Move](https://github.com/react-tools/react-move) - React Move 🌀 Beautiful, data-driven animations for React [React Move Demo Site](https://react-move.js.org)
 * [React Motion](https://github.com/chenglou/react-motion) - A spring that solves your animation problems. See [react-motion](#react-motion).
 * [React Spring](https://github.com/drcmda/react-spring) - Helping react-motion and animated to become best friends.
-* [React Pose](https://popmotion.io/pose/) - Declarative motion system for HTML, SVG & React (based in Popmotion).
+* 🆕[React Pose](https://popmotion.io/pose/) - Declarative motion system for HTML, SVG & React (based in Popmotion).
 * [Animated](https://github.com/animatedjs/animated) - Declarative Animations Library for React and React Native. [Interactive Docs](http://animatedjs.github.io/interactive-docs/).
 * [React Move](https://github.com/react-tools/react-move) - Beautiful, data-driven animations for React.
 * [React Anime](https://github.com/hyperfuse/react-anime) - A super easy animation library for React (based on anime.js).
 * [React Lottie](https://github.com/chenqingspring/react-lottie) - Easily add high-quality animation to any native app.
+* 🆕[Data Driven Motion](https://github.com/tkh44/data-driven-motion).
+
+## React UI Libraries with Motion
+
+* 🆕[Ant Motion](https://github.com/ant-design/ant-motion).
 
 # JavaScript Animation Libraries  
   

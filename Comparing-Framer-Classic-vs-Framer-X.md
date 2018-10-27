@@ -56,7 +56,7 @@
 | Import Framer Classic    |                |    ✅    |
 | Import Framer X          |                |
 | Import Sketch            |       ✅       |          |
-| Copy & Paste from Sketch |       ✅       |    ✅    |
+| Copy & Paste from Sketch |       ❌       |    ✅    |
 | Import Figma URL         |       ✅       |          |
 | Import Photoshop         |       ✅       |          |
 
@@ -66,9 +66,10 @@
 | :--------------------- | :------------: | :------: |
 | Framer Cloud           |       ✅       |    ❌    |
 | Framer iOS Preview App |       ✅       |    ❌    |
-| Framer X Preview       | Not Supported  |    ✅    |
+| FX Web Preview         | Not Supported  |    ✅    |
+| FX Export Web Preview  |       ❌       |    ✅    |
 | Export PNG             |       ✅       |    ✅    |
 | Export JPG             |       ✅       |    ✅    |
 | Export WEBP            |       ✅       |    ✅    |
 | Export PDF             |       ✅       |    ✅    |
-| Export SVG             |       ❌       |    ❌    |
+| Export SVG             |       ✅       |    ✅    |

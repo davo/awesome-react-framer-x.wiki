@@ -16,15 +16,27 @@
 
 		``yarn config set strict-ssl true --global``
 
+
+## Debugging a Framer X project
+
+- Debugging a Framer X project using the [Chrome Dev Tools](https://developers.google.com/web/tools/chrome-devtools/):
+
+	1. - Generate and load the Live Preview URL on Framer X on Google Chrome.
+	![Framer X Live Preview](https://i.imgur.com/OAdoeow.png)
+
+	2. - To open the Chrome Dev Tools simply use the shortcut ``Option + Command + I``. Learn more about [Chrome Dev Tools for Beginners](https://developers.google.com/web/tools/chrome-devtools/beginners/html).
+
+	3. - Alternatively you can load the URL from the Framer X Preview Window by using [http://0.0.0.0:4567/_app/resources/Vekter/preview.html](http://0.0.0.0:4567/_app/resources/Vekter/preview.html)
+
+
 ### Debugging a Framer X project with the [React Developer Tools Extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en).
 
 - **Installing React Developers Tools on Chrome**:
 
-	- 1. Go to [https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en](React Developers Tools) Chrome Extension page and install. This will add React debugging tools to the [https://developers.google.com/web/tools/chrome-devtools/](Chrome Dev Tools).
+	1. - Go to [React Developers Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) Chrome Extension page and install. This will add React debugging tools to the [Chrome Dev Tools](https://developers.google.com/web/tools/chrome-devtools/).
+	![React Developer Tools for Chrome](https://lh3.googleusercontent.com/GjX6Q3_FVJfc0DqE2wiPKkgOfth6otzV-D7GV-wB6sH5_t1oodMaHOBLsYOLeydb85bKWu6X=w480-h300)
 
-![React Developer Tools for Chrome](https://lh3.googleusercontent.com/GjX6Q3_FVJfc0DqE2wiPKkgOfth6otzV-D7GV-wB6sH5_t1oodMaHOBLsYOLeydb85bKWu6X=w480-h300)
+	2. - Generate and load the Live Preview URL on Framer X.
+![Framer X Live Preview](https://i.imgur.com/OAdoeow.png)
 
-	- 2. Generate and load the Live Preview URL on Framer X.
-
-
-	- 3. Alternatively you can load the URL from the Framer X Preview Window by using [http://0.0.0.0:4567/_app/resources/Vekter/preview.html](http://0.0.0.0:4567/_app/resources/Vekter/preview.html)
+	3. - Alternatively you can load the URL from the Framer X Preview Window by using [http://0.0.0.0:4567/_app/resources/Vekter/preview.html](http://0.0.0.0:4567/_app/resources/Vekter/preview.html)

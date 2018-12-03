@@ -1,4 +1,4 @@
-## Framer is not loading components from the store 
+## Framer X is not loading components from the store.
 
 - Potential issues:
 	- Your internet connectivity could be preventing ``yarn`` to reach Framer private repositories. This might be occurring for multiple reasons (Corporate connectivity policies, firewalls, proxies, etc)
@@ -12,5 +12,6 @@
 	- Set ``yarn`` strict-ssl to false by running:
 		``yarn config set strict-ssl false --global``
 
-	- **If** you want to enable the SSL configuration on ``yarn``, simply run: 
+	- **If** you want to enable the SSL configuration on ``yarn``, simply run:
+
 		``yarn config set strict-ssl true --global``

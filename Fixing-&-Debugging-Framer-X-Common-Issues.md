@@ -50,3 +50,5 @@
 ![Framer X Live Preview](https://i.imgur.com/OAdoeow.png)
 
 	- Alternatively you can load the URL from the Framer X Preview Window by using [http://0.0.0.0:4567/_app/resources/Vekter/preview.html](http://0.0.0.0:4567/_app/resources/Vekter/preview.html)
+
+    - Furthermore, you can load the full preview experience (with the mockup device) by using [http://0.0.0.0:4567/_app/resources/Vekter/preview.html?imageBaseURL=http://0.0.0.0:4567&projectURL=http://0.0.0.0:4567](http://0.0.0.0:4567/_app/resources/Vekter/preview.html?imageBaseURL=http://0.0.0.0:4567&projectURL=http://0.0.0.0:4567)

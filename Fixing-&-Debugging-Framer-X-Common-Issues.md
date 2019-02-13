@@ -35,7 +35,7 @@
 	Important: Framer X needs to be running in order to load the URL from the Preview Window.
 
 
-### Debugging a Framer X project with the [React Developer Tools Extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en).
+### Debugging a Framer X project with the [React Developer Tools Extension for Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) or [React Dev Tools for Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/).
 
 - **Installing React Developers Tools on Chrome**:
 

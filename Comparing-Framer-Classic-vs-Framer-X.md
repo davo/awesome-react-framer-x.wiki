@@ -1,6 +1,6 @@
 ### Framer Classic vs Framer X
 
-#### Figuring what's different betweeen Framer Classic and Framer X.
+#### Figuring what's different between Framer Classic and Framer X.
 
 ## Code
 
